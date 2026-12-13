@@ -74,9 +74,14 @@ class RepositoryItemDetails extends Component {
   getGitHubUserRepositoryItemDetails = async () => {
     const {username, repoName} = this.props
 
+    if (!username || username.trim() === '') {
+      this.setState({apiStatus: apiStatusConstants.failure})
+      return // Exit early if username is invalid
+    }
+
     this.setState({apiStatus: apiStatusConstants.inProgress})
 
-    const url = `https://apis2.ccbp.in/gpv/specific-repo/${username}/${repoName}?api_key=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`
+    const url = `https://apis2.ccbp.in/gpv/specific-repo/${username}/${repoName}?api_key=${process.env.REACT_APP_GITHUB_API_KEY}`
     const options = {
       method: 'GET',
     }
@@ -293,4 +298,3 @@ class RepositoryItemDetails extends Component {
   }
 }
 export default RepositoryItemDetails
-

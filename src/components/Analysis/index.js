@@ -42,7 +42,7 @@ class Analysis extends Component {
 
     this.setState({apiStatus: apiStatusConstants.inProgress})
 
-    const url = `https://apis2.ccbp.in/gpv/profile-summary/${username}?api_key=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`
+    const url = `https://apis2.ccbp.in/gpv/profile-summary/${username}?api_key=${process.env.REACT_APP_GITHUB_API_KEY}`
     const options = {
       method: 'GET',
     }
@@ -58,6 +58,7 @@ class Analysis extends Component {
         apiStatus: apiStatusConstants.success,
       })
     } else {
+      console.error('Failed to fetch analysis details:', response.statusText)
       this.setState({apiStatus: apiStatusConstants.failure})
     }
   }
@@ -83,7 +84,7 @@ class Analysis extends Component {
     quarterCommitKeyNames.forEach(keyName => {
       quarterCommitData.push({
         name: keyName,
-        commits: quarterCommitCount[keyName],
+        count: quarterCommitCount[keyName],
       })
     })
     const quarterCommitSlicedData = quarterCommitData
@@ -262,4 +263,3 @@ class Analysis extends Component {
   }
 }
 export default Analysis
-

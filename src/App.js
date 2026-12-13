@@ -32,16 +32,19 @@ class App extends Component {
         <div className="appContainer">
           <Switch>
             <Route exact path="/" component={HomeContainer} />
+
             <Route
               exact
               path="/repositories"
               component={RepositoriesContainer}
             />
+
             <Route
               exact
               path="/repositories/:repoName"
               component={RepositoryItemDetailsContainer}
             />
+
             <Route exact path="/analysis" component={AnalysisContainer} />
             <Route exact path="/not-found" component={NotFound} />
             <Redirect to="/not-found" />

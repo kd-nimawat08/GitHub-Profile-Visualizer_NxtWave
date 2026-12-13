@@ -47,7 +47,7 @@
   padding: 10px 12px 10px 12px;
   gap: 10px;
   border-radius: 0px 4px 4px 0px;
-  opacity: 0px;
+  opacity: 1px;
   background: #4f4e4c;
   display: flex;
   flex-direction: column;

@@ -63,7 +63,7 @@ class Repository extends Component {
 
     this.setState({apiStatus: apiStatusConstants.inProgress})
 
-    const url = `https://apis2.ccbp.in/gpv/repos/${username}?api_key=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`
+    const url = `https://apis2.ccbp.in/gpv/repos/${username}?api_key=${process.env.REACT_APP_GITHUB_API_KEY}`
     const options = {
       method: 'GET',
     }

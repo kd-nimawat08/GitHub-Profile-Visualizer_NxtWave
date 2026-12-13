@@ -12,13 +12,8 @@ class Header extends Component {
     this.setState({activeStatus: !activeStatus})
   }
 
-  /* onClickLink = () => {
-    this.setState({color: true})
-  } */
-
   render() {
     const {activeStatus} = this.state
-    /* const cssStylingLink = color ? 'act-style-link' : '' */
 
     return (
       <div className="container">

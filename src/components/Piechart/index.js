@@ -29,7 +29,7 @@ const Piechart = props => {
         >
           {data.map((entry, index) => (
             <Cell
-              key={data.name + data.value}
+              key={`${entry.name}-${entry.value}`}
               fill={COLORS[index % COLORS.length]}
             />
           ))}

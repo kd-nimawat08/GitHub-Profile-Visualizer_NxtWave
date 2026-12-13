@@ -23,4 +23,20 @@ yarn-error.log*
 .idea/
 .eslintcache
 .vscode/
+
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Backup files
+package.json.backup
+*.backup
+
+# NxtWave configuration and test results
+.projectConfig.json
 .results
+# Bun lock file
+/bun.lock
+
+/node_modules.verified.backup/

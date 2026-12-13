@@ -1,4 +1,12 @@
-import {LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip} from 'recharts'
+import {
+  LineChart,
+  Line,
+  XAxis,
+  YAxis,
+  CartesianGrid,
+  Tooltip,
+  Legend,
+} from 'recharts'
 
 const LinearChart = props => {
   const {quarterCommitCount} = props
@@ -18,10 +26,16 @@ const LinearChart = props => {
       }}
     >
       <CartesianGrid strokeDasharray="3 3" />
-      <XAxis dataKey="name" />
+      <XAxis dataKey="name" interval={0} />
       <YAxis />
       <Tooltip />
-      <Line type="" dataKey="commits" stroke="#8884d8" activeDot={{r: 8}} />
+      <Legend />
+      <Line
+        type="monotone"
+        dataKey="count"
+        stroke="#8884d8"
+        activeDot={{r: 8}}
+      />
     </LineChart>
   )
 }

@@ -32,7 +32,11 @@ class Home extends Component {
   }
 
   componentDidMount() {
-    this.getGitHubUserProfileDetails()
+    const {username} = this.props
+
+    if (username) {
+      this.getGitHubUserProfileDetails()
+    }
   }
 
   getGitHubUserProfileDetails = async () => {
@@ -40,7 +44,7 @@ class Home extends Component {
 
     this.setState({apiStatus: apiStatusConstants.inProgress})
 
-    const GitHubUserProfileUrl = `https://apis2.ccbp.in/gpv/profile-details/${username}?api_key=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`
+    const GitHubUserProfileUrl = `https://apis2.ccbp.in/gpv/profile-details/${username}?api_key=${process.env.REACT_APP_GITHUB_API_KEY}`
     const options = {
       method: 'GET',
     }
@@ -171,7 +175,7 @@ class Home extends Component {
               </div>
             </div>
             <div className="company-container">
-              <h1 className="company-heading">Company Url</h1>
+              <h1 className="company-heading">Organization URL</h1>
               <div className="companyUrl">
                 <IoMdLink className="icon-style" />
                 <a href={organizationsUrl} className="company">
@@ -238,8 +242,8 @@ class Home extends Component {
     return (
       <UsernameContext.Consumer>
         {value => {
-          const {profileDetails, isError, errorMsg} = this.state
-          const isListEmpty = profileDetails.length === 0
+          const {apiStatus, isError, errorMsg} = this.state
+          const isInitial = apiStatus === apiStatusConstants.initial
           const {username, changeUserName} = value
 
           const onChangeUserName = event => {
@@ -293,7 +297,7 @@ class Home extends Component {
                   </>
                 ) : (
                   <div>
-                    {isListEmpty ? (
+                    {isInitial ? (
                       <div>
                         <h1 className="heading">Github Profile Visualizer</h1>
                         <img
@@ -316,4 +320,3 @@ class Home extends Component {
   }
 }
 export default Home
-
