@@ -46,8 +46,6 @@ Developed as part of the NxtWave CCBP 2.0 program.
 
 ## Project Highlights
 
-- Achieved 125/125 test cases in the original
-  NxtWave project assessment.
 - Implemented reusable React components.
 - Managed shared application state using Context API.
 - Integrated REST APIs with asynchronous data fetching.
