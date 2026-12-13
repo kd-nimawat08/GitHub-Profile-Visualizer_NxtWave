@@ -138,3 +138,62 @@
     color: #ffffff;
   }
 }
+/* Portfolio repository layout improvements */
+
+.repositoriesContainer .repositories-success-container {
+  width: 70%;
+  max-width: 1200px;
+  min-height: 90vh;
+  margin: 0 auto;
+  padding: 24px 0 32px;
+  box-sizing: border-box;
+}
+
+.repositoriesContainer .repositorySuccessHeading {
+  font-size: 25px;
+  font-weight: 500;
+  line-height: 32px;
+  margin: 0 0 24px;
+  color: #f8fafc;
+}
+
+.repositoryProfileContainer {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.repositoryUsername {
+  font-family: 'Roboto', sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  color: #f8fafc;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.repositoryProfileAvatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  margin-left: 16px;
+}
+
+@media screen and (max-width: 767px) {
+  .repositoriesContainer .repositories-success-container {
+    width: 94%;
+  }
+
+  .repositoryUsername {
+    font-size: 20px;
+  }
+
+  .repositoryProfileAvatar {
+    width: 40px;
+    height: 40px;
+  }
+}

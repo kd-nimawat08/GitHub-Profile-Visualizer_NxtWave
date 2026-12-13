@@ -149,3 +149,112 @@
   width: 100%;
   text-decoration: none;
 }
+
+/* Portfolio repository card improvements */
+
+.repositoriesContainer .repositoryItemContainer {
+  width: 100%;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 20px;
+  box-sizing: border-box;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.repositoriesContainer .repositoryItemContainer:hover {
+  background-color: #263449;
+  border-color: #818cf8;
+}
+
+.repositoriesContainer .repoItemHeading {
+  font-size: 20px;
+  font-weight: 600;
+  color: #60a5fa;
+  margin: 0 0 12px;
+  overflow-wrap: anywhere;
+}
+
+.repositoriesContainer .repoItemDesc {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #cbd5e1;
+  margin: 0 0 16px;
+  overflow-wrap: anywhere;
+}
+
+.repositoriesContainer .languagesListContainer {
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.repositoriesContainer .repoCountContainer {
+  gap: 16px;
+  align-items: center;
+}
+
+.repositoriesContainer .repoItemStar,
+.repositoriesContainer .repoItemForks {
+  font-size: 14px;
+  color: #cbd5e1;
+}
+
+.repositoriesContainer .repoLinkContainer {
+  display: block;
+  width: 100%;
+  min-width: 0;
+}
+
+@media screen and (max-width: 767px) {
+  .repositoriesContainer .repositoryItemContainer {
+    padding: 16px;
+  }
+
+  .repositoriesContainer .repoItemHeading {
+    font-size: 18px;
+  }
+}
+
+/* Compact repository cards */
+
+.repositoriesContainer .repositoryItemContainer {
+  padding: 12px 20px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+}
+
+.repositoriesContainer .repoItemHeading {
+  font-size: 18px;
+  line-height: 24px;
+  margin: 0 0 6px;
+}
+
+.repositoriesContainer .repoItemDesc {
+  font-size: 14px;
+  line-height: 20px;
+  margin: 0 0 8px;
+}
+
+.repositoriesContainer .repoItemDesc:empty {
+  display: none;
+}
+
+.repositoriesContainer .languagesListContainer {
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.repositoriesContainer .repoItemStar,
+.repositoriesContainer .repoItemForks {
+  font-size: 13px;
+  margin: 0;
+}
+
+.repositoriesContainer .start-image,
+.repositoriesContainer .git-image {
+  height: 16px;
+  width: 16px;
+  margin-right: 6px;
+}

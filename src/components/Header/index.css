@@ -1,18 +1,22 @@
 .container {
-  background-color: #0f172a;
+  background-color: #1e293b;
   padding: 3px;
   position: sticky;
   top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid #334155;
 }
 
 .header-container {
   height: 10vh;
-  width: 100%;
+  width: 94%;
+  max-width: 1600px;
+  margin: 0 auto;
   display: flex;
   flex-direction: row;
-  justify-content: space-around;
+  justify-content: space-between;
   align-items: center;
-  background-color: #0f172a;
+  background-color: #1e293b;
   border: none;
 }
 .heading-nav-link {
@@ -20,8 +24,8 @@
 }
 .header-heading {
   font-family: 'Roboto';
-  font-size: 20px;
-  font-weight: 500;
+  font-size: 28px;
+  font-weight: 600;
   color: #ffffff;
 }
 .menu-button {
@@ -37,7 +41,7 @@
   flex-direction: column;
   justify-content: flex-start;
   align-items: flex-start;
-  background-color: #0f172a;
+  background-color: #1e293b;
   padding-left: 28px;
 }
 
@@ -71,5 +75,23 @@
   }
   .nav-items-container {
     display: none;
+  }
+}
+
+.items-nav {
+  padding: 0;
+  margin: 0;
+  gap: 24px;
+}
+
+@media screen and (max-width: 767px) {
+  .header-container {
+    width: 94%;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .header-heading {
+    font-size: 20px;
   }
 }

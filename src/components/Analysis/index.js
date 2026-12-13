@@ -139,9 +139,10 @@ class Analysis extends Component {
               <img src={avatarUrl} alt={login} className="repoAvatarUrl" />
             </div>
             <div className="linearChartContainer">
-              <div>
-                <LinearChart quarterCommitCount={quarterCommitSlicedData} />
-              </div>
+              <h2 className="quarterlyCommitHeading">
+                Quarterly Commit Activity
+              </h2>
+              <LinearChart quarterCommitCount={quarterCommitSlicedData} />
             </div>
             <div className="langRepoCommitCountContainer">
               <div className="pielanguageCountContainer">

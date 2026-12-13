@@ -1,45 +1,57 @@
-import {PieChart, Pie, Legend, Cell} from 'recharts'
+import {
+  PieChart,
+  Pie,
+  Legend,
+  Cell,
+  ResponsiveContainer,
+  Tooltip,
+} from 'recharts'
 
 const COLORS = [
-  'Pink',
-  '#00C49F',
-  '#FFBB28',
-  '#0088FE',
-  '#F2637F',
-  'Orange',
-  'purple',
+  '#38bdf8',
+  '#2dd4bf',
+  '#fbbf24',
+  '#f472b6',
+  '#818cf8',
+  '#fb923c',
+  '#a78bfa',
+  '#4ade80',
+  '#f87171',
+  '#94a3b8',
 ]
 
 const RepoCommitCountPie = props => {
   const {repoCommitCount} = props
-  const data = repoCommitCount
 
   return (
-    <PieChart width={400} height={200}>
-      <Pie
-        cx="50%"
-        cy="50%"
-        data={data}
-        startAngle={0}
-        endAngle={360}
-        innerRadius="40%"
-        outerRadius="70%"
-        dataKey="value"
-      >
-        {data.map((entry, index) => (
-          <Cell
-            key={`${entry.name}-${entry.value}`}
-            fill={COLORS[index % COLORS.length]}
-          />
-        ))}
-      </Pie>
-      <Legend
-        iconType="square"
-        layout="vertical"
-        verticalAlign="middle"
-        align="right"
-      />
-    </PieChart>
+    <ResponsiveContainer width="100%" height={380}>
+      <PieChart>
+        <Pie
+          cx="50%"
+          cy="45%"
+          data={repoCommitCount}
+          innerRadius="45%"
+          outerRadius="80%"
+          dataKey="value"
+          paddingAngle={2}
+          stroke="none"
+        >
+          {repoCommitCount.map((entry, index) => (
+            <Cell
+              key={`${entry.name}-${entry.value}`}
+              fill={COLORS[index % COLORS.length]}
+            />
+          ))}
+        </Pie>
+        <Tooltip />
+        <Legend
+          iconType="circle"
+          layout="horizontal"
+          verticalAlign="bottom"
+          align="center"
+        />
+      </PieChart>
+    </ResponsiveContainer>
   )
 }
 

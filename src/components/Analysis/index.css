@@ -281,3 +281,236 @@
   text-align: left;
   color: #f8fafc;
 }
+
+/* Portfolio dashboard improvements */
+
+.AnalysisSuccessViewContainer {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 30px 24px;
+  box-sizing: border-box;
+}
+
+.analysisHeadingContainer {
+  width: 100%;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.linearChartContainer {
+  width: 100%;
+  min-width: 0;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 24px 16px;
+  margin: 0 0 24px;
+  box-sizing: border-box;
+}
+
+.langRepoCommitCountContainer {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+.pielanguageCountContainer,
+.pielCommitanguageCountContainer {
+  min-width: 0;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 24px;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.pieLangCountHeadingRep,
+.pieLangCountHeading {
+  font-size: 22px;
+  font-weight: 500;
+  margin-top: 0;
+  padding-bottom: 12px;
+}
+
+.repoCommitDescContainer {
+  width: 100%;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 24px;
+  margin-top: 24px;
+  box-sizing: border-box;
+}
+
+.repoCommitContainer {
+  width: 100%;
+  min-width: 0;
+}
+
+.repoCommitHeading {
+  font-size: 22px;
+  text-align: left;
+  margin: 0 0 20px;
+}
+
+@media screen and (max-width: 767px) {
+  .AnalysisSuccessViewContainer {
+    padding: 20px 12px;
+  }
+
+  .langRepoCommitCountContainer {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .linearChartContainer {
+    padding: 16px 8px;
+  }
+
+  .pielanguageCountContainer,
+  .pielCommitanguageCountContainer,
+  .repoCommitDescContainer {
+    padding: 16px;
+  }
+
+  .pieLangCountHeadingRep,
+  .pieLangCountHeading,
+  .repoCommitHeading {
+    font-size: 18px;
+  }
+}
+
+.linearChartContainer {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: 370px;
+}
+
+.linearChartContainer .recharts-responsive-container {
+  width: 100%;
+  min-width: 0;
+}
+
+/* Dashboard alignment improvements */
+
+.analysisContainer .testcaseContainer {
+  width: 70%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 0;
+  box-sizing: border-box;
+}
+
+.analysisContainer .analysisTestHeading {
+  padding: 0;
+  margin: 0 0 24px;
+}
+
+.analysisContainer .AnalysisSuccessViewContainer {
+  width: 100%;
+  max-width: none;
+  min-height: auto;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+}
+
+.analysisContainer .analysisHeadingContainer {
+  width: 100%;
+  align-items: center;
+  margin: 0 0 24px;
+}
+
+.analysisContainer .analysis {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 28px;
+  margin: 0;
+}
+
+.analysisContainer .linearChartContainer {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: auto;
+  margin: 0 0 24px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.quarterlyCommitHeading {
+  color: #f8fafc;
+  font-family: 'Roboto', sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  margin: 0 0 16px;
+}
+
+@media screen and (max-width: 767px) {
+  .analysisContainer .testcaseContainer {
+    width: 94%;
+  }
+
+  .analysisContainer .linearChartContainer {
+    padding: 12px;
+  }
+}
+
+/* Pie chart layout improvements */
+
+.analysisContainer .langRepoCommitCountContainer {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.analysisContainer .pielanguageCountContainer,
+.analysisContainer .pielCommitanguageCountContainer {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.analysisContainer .repoCommitDescContainer {
+  width: 100%;
+  display: block;
+  margin-top: 24px;
+}
+
+.analysisContainer .repoCommitContainer {
+  width: 100%;
+  min-width: 0;
+  display: block;
+}
+
+.pieLangCountHeadingRep,
+.pieLangCountHeading,
+.repoCommitHeading {
+  text-align: center;
+  font-size: 20px;
+  margin: 0 0 16px;
+  padding: 0;
+}
+
+.analysisContainer .recharts-legend-item-text {
+  color: #cbd5e1 !important;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+@media screen and (max-width: 991px) {
+  .analysisContainer .langRepoCommitCountContainer {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

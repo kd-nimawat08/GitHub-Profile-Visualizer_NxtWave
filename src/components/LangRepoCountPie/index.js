@@ -1,44 +1,51 @@
-import {PieChart, Pie, Legend, Cell, ResponsiveContainer} from 'recharts'
+import {
+  PieChart,
+  Pie,
+  Legend,
+  Cell,
+  ResponsiveContainer,
+  Tooltip,
+} from 'recharts'
 
 const COLORS = [
-  '#0088FE',
-  '#00C49F',
-  '#FFBB28',
-  'Pink',
-  '#F2637F',
-  'Orange',
-  'purple',
+  '#38bdf8',
+  '#2dd4bf',
+  '#fbbf24',
+  '#f472b6',
+  '#818cf8',
+  '#fb923c',
+  '#a78bfa',
 ]
 
 const LanguageRepoCountPie = props => {
   const {langRepoCount} = props
-  const data = langRepoCount
 
   return (
-    <ResponsiveContainer width="100%" height={200}>
+    <ResponsiveContainer width="100%" height={300}>
       <PieChart>
         <Pie
           cx="50%"
-          cy="50%"
-          data={data}
-          startAngle={0}
-          endAngle={360}
-          innerRadius="40%"
-          outerRadius="70%"
+          cy="45%"
+          data={langRepoCount}
+          innerRadius="45%"
+          outerRadius="80%"
           dataKey="value"
+          paddingAngle={2}
+          stroke="none"
         >
-          {data.map((entry, index) => (
+          {langRepoCount.map((entry, index) => (
             <Cell
               key={`${entry.name}-${entry.value}`}
               fill={COLORS[index % COLORS.length]}
             />
           ))}
         </Pie>
+        <Tooltip />
         <Legend
-          iconType="square"
-          layout="vertical"
-          verticalAlign="middle"
-          align="right"
+          iconType="circle"
+          layout="horizontal"
+          verticalAlign="bottom"
+          align="center"
         />
       </PieChart>
     </ResponsiveContainer>

@@ -183,13 +183,16 @@ class Repository extends Component {
           <>
             <h1 className="repositorySuccessHeading">Repositories</h1>
             <div className="repositorySuccessListContainer">
-              <h1>
-                <span> {repositoriesList[0].owner.login}</span>
-              </h1>
-              <img
-                src={repositoriesList[0].owner.avatarUrl}
-                alt={repositoriesList[0].owner.login}
-              />
+              <div className="repositoryProfileContainer">
+                <h1 className="repositoryUsername">
+                  {repositoriesList[0].owner.login}
+                </h1>
+                <img
+                  src={repositoriesList[0].owner.avatarUrl}
+                  alt={repositoriesList[0].owner.login}
+                  className="repositoryProfileAvatar"
+                />
+              </div>
               {repositoriesList.map(eachRepository => (
                 <RepositoryCard
                   repositoryDetails={eachRepository}
